@@ -1,0 +1,40 @@
+docker-compose.yml
+  s_e955d719b4afd6::t_59d1f1029473da 6,20
+  s_ce098d837071e9::t_ea7f842e2730db 12-13,15-16
+  s_d9f11acc7f6f82::t_f77d82e9c58ed7 17-19
+  s_d9f11acc7f6f82::t_d4d694312801ea 26-28
+postgresql.conf
+  s_e955d719b4afd6::t_90b47f6a8046b6 1-7
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.15",
+  "base_commit_sha": "c0c3dc2685e1e700f9409e29e002feac391ff505",
+  "prompts": {},
+  "sessions": {
+    "s_ce098d837071e9": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "33310583-580f-4caa-ad6d-ed9d4e87f882",
+        "model": "claude-opus-4-8"
+      },
+      "human_author": "Alice Kile <alice.kile@deliveryhero.com>"
+    },
+    "s_d9f11acc7f6f82": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "8518ccfe-458a-4fb4-aab8-9a6ec167edc0",
+        "model": "claude-opus-4-8"
+      },
+      "human_author": "Alice Kile <alice.kile@deliveryhero.com>"
+    },
+    "s_e955d719b4afd6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "9f240d8d-3736-460b-aced-a58c08ff3753",
+        "model": "claude-opus-4-8"
+      },
+      "human_author": "Alice Kile <alice.kile@deliveryhero.com>"
+    }
+  }
+}
