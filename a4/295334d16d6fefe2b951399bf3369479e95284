@@ -1,0 +1,21 @@
+.gitignore
+  s_5ddd06e7e6c6ef::t_121ad7ac8165f1 1-17
+docker-compose.yml
+  s_5ddd06e7e6c6ef::t_c256759bfcc725 1-18
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.15",
+  "base_commit_sha": "a4295334d16d6fefe2b951399bf3369479e95284",
+  "prompts": {},
+  "sessions": {
+    "s_5ddd06e7e6c6ef": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c4e4d58d-dad6-42b6-b5ff-ad2fc2028292",
+        "model": "unknown"
+      },
+      "human_author": "Alice Kile <alice.kile@deliveryhero.com>"
+    }
+  }
+}
