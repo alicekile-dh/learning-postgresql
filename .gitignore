@@ -1,0 +1,17 @@
+# Local Postgres data (mounted volume)
+/data/
+
+# Environment / secrets
+.env
+*.env
+!.env.example
+
+# Local Claude Code settings
+.claude/settings.local.json
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
